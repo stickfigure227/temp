@@ -332,5 +332,15 @@ window.wkdV4=window.wkdV41=window.wkdV42={setLanguage:apply,languages:metadata.m
  panel.addEventListener('close',()=>{if(frame){frame.remove();frame=null;load.hidden=false}trigger.focus()});
  window.addEventListener('wheel',e=>{if(panel.open)e.stopImmediatePropagation()},{capture:true,passive:true});window.addEventListener('keydown',e=>{if(panel.open)e.stopPropagation()},{capture:true});
 })();
+   function autoClickPlay() {
+    const playButton = document.querySelector(".music-play");
+    const audio = document.getElementById("backgroundAudio");
+
+    if (playButton && audio && audio.paused) {
+        playButton.click();
+    }
+}
+
+window.addEventListener("load", autoClickPlay);
 </script>
 </body></html>
