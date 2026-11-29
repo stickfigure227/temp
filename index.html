@@ -23,14 +23,26 @@ const SITE_CONFIG = {
     },
     defaultLanguage: "en",
     detectBrowserLanguage: true,
-    music: {
-        enabled: true,
-        mode: "audio",
-        youtubeMusicUrl: "",
-        audioUrl: "https://suno.com/s/ZKlrFNQMrmLrB0TB", // supply your own licensed audio
-        volume: 0.25,
-        loop: true
-    }
+      music: {
+          enabled: true,
+          mode: "audio",
+      
+          playlist: [
+              { title: "Hotel Café Lounge", src: "Music/Hotel Café Lounge.mp3" },
+              { title: "I Make My Own Room", src: "Music/I Make My Own Room.mp3" },
+              { title: "Late Night Melody", src: "Music/Late Night Melody.mp3" },
+              { title: "Late Night Swing", src: "Music/Late Night Swing.mp3" },
+              { title: "Late-Evening Lounge", src: "Music/Late-Evening Lounge.mp3" },
+              { title: "Midnight Lounge", src: "Music/Midnight Lounge.mp3" },
+              { title: "Restrained Melody", src: "Music/Restrained Melody.mp3" },
+              { title: "Stay A Little", src: "Music/Stay A Little.mp3" }
+          ],
+      
+          autoplay: true,
+          shuffle: true,
+          loop: true,
+          volume: 0.25
+      }
 };
 /* ==================== END SITE CONFIGURATION ==================== */
 </script>
